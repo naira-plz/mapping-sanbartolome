@@ -7,3 +7,290 @@ Template: astra
 Version: 1.0.0
 Text Domain: mapping-san-bartolome
 */
+
+/* =========================================
+   MAPPING SAN BARTOLOME
+   Identidad visual y portada
+========================================= */
+
+:root {
+    --mapping-dark: #20201d;
+    --mapping-sand: #e9ddc7;
+    --mapping-terracotta: #b96543;
+    --mapping-white: #f8f6f0;
+    --mapping-text: #33332f;
+}
+
+/* BASE */
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: var(--mapping-white);
+    color: var(--mapping-text);
+    font-family: Arial, sans-serif;
+}
+
+.mapping-home {
+    width: 100%;
+    overflow: hidden;
+}
+
+.mapping-home h1,
+.mapping-home h2,
+.mapping-home h3,
+.mapping-home p {
+    margin-top: 0;
+}
+
+.mapping-eyebrow {
+    display: block;
+    margin-bottom: 20px;
+    color: var(--mapping-terracotta);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 3px;
+}
+
+/* PORTADA PRINCIPAL */
+
+.mapping-hero {
+    position: relative;
+    display: flex;
+    align-items: center;
+    min-height: 620px;
+    padding: 90px 10%;
+    background:
+        linear-gradient(90deg, rgba(20, 20, 18, .88), rgba(20, 20, 18, .18)),
+        linear-gradient(135deg, #39352e, #8b765d 55%, #c2a887);
+    color: white;
+}
+
+.mapping-hero-content {
+    max-width: 680px;
+}
+
+.mapping-hero .mapping-eyebrow {
+    color: #e6b18f;
+}
+
+.mapping-hero h1 {
+    margin-bottom: 25px;
+    color: white;
+    font-size: clamp(48px, 7vw, 88px);
+    line-height: 1.05;
+    font-weight: 700;
+}
+
+.mapping-hero p {
+    max-width: 460px;
+    margin-bottom: 35px;
+    color: #f0ece5;
+    font-size: 19px;
+    line-height: 1.7;
+}
+
+.mapping-button {
+    display: inline-block;
+    padding: 16px 27px;
+    background: var(--mapping-terracotta);
+    color: white !important;
+    text-decoration: none !important;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    transition: background .3s ease;
+}
+
+.mapping-button:hover {
+    background: #954a31;
+}
+
+.mapping-hero-bottom {
+    position: absolute;
+    right: 10%;
+    bottom: 30px;
+    left: 10%;
+    display: flex;
+    justify-content: space-between;
+    color: #e8dfd3;
+    font-size: 10px;
+    letter-spacing: 2px;
+}
+
+/* INTRODUCCION */
+
+.mapping-intro {
+    max-width: 850px;
+    margin: 0 auto;
+    padding: 110px 25px;
+    text-align: center;
+}
+
+.mapping-intro h2,
+.mapping-map-section h2 {
+    margin-bottom: 25px;
+    color: var(--mapping-dark);
+    font-size: clamp(32px, 4vw, 48px);
+}
+
+.mapping-intro p,
+.mapping-map-section p {
+    max-width: 680px;
+    margin: 0 auto;
+    color: #68665f;
+    font-size: 17px;
+    line-height: 1.9;
+}
+
+/* LUGARES DESTACADOS */
+
+.mapping-places {
+    padding: 90px 10%;
+    background: var(--mapping-sand);
+}
+
+.mapping-section-heading {
+    display: flex;
+    align-items: end;
+    justify-content: space-between;
+    margin-bottom: 45px;
+}
+
+.mapping-section-heading h2 {
+    margin-bottom: 0;
+    color: var(--mapping-dark);
+    font-size: clamp(32px, 4vw, 46px);
+}
+
+.mapping-counter {
+    color: #827967;
+    font-size: 12px;
+    letter-spacing: 2px;
+}
+
+.mapping-place-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 25px;
+}
+
+.mapping-place-card {
+    position: relative;
+    min-height: 340px;
+    padding: 40px;
+    background: var(--mapping-white);
+    border-bottom: 4px solid var(--mapping-terracotta);
+}
+
+.mapping-place-number {
+    margin-bottom: 55px;
+    color: var(--mapping-terracotta);
+    font-size: 15px;
+    font-weight: 700;
+}
+
+.mapping-place-content > span {
+    color: #8a8173;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.mapping-place-content h3 {
+    margin: 15px 0;
+    color: var(--mapping-dark);
+    font-size: 28px;
+}
+
+.mapping-place-content p {
+    color: #68665f;
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+.mapping-place-content a {
+    display: inline-block;
+    margin-top: 15px;
+    color: var(--mapping-terracotta);
+    font-size: 13px;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+/* MAPA */
+
+.mapping-map-section {
+    padding: 100px 10%;
+    text-align: center;
+}
+
+#mapping-map {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 380px;
+    margin-top: 45px;
+    background: #e5e3dc;
+    color: #68665f;
+    border: 1px solid #d5d0c5;
+    font-size: 14px;
+}
+
+/* ADAPTACION A MOVILES */
+
+@media (max-width: 768px) {
+
+    .mapping-hero {
+        min-height: 540px;
+        padding: 70px 7%;
+    }
+
+    .mapping-hero h1 {
+        font-size: 52px;
+    }
+
+    .mapping-hero p {
+        font-size: 16px;
+    }
+
+    .mapping-hero-bottom {
+        right: 7%;
+        left: 7%;
+        font-size: 8px;
+    }
+
+    .mapping-intro {
+        padding: 75px 7%;
+    }
+
+    .mapping-places {
+        padding: 75px 7%;
+    }
+
+    .mapping-section-heading {
+        align-items: start;
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .mapping-place-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .mapping-place-card {
+        min-height: auto;
+        padding: 30px;
+    }
+
+    .mapping-place-number {
+        margin-bottom: 35px;
+    }
+
+    .mapping-map-section {
+        padding: 75px 7%;
+    }
+
+}
