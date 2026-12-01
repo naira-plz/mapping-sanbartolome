@@ -294,3 +294,64 @@ body {
     }
 
 }
+/* FICHAS INDIVIDUALES */
+
+.mapping-detail {
+    width: 100%;
+    overflow: hidden;
+}
+
+.mapping-detail-hero {
+    padding: 100px 10%;
+    background: var(--mapping-dark);
+    color: white;
+}
+
+.mapping-detail-hero h1 {
+    max-width: 800px;
+    margin-bottom: 20px;
+    color: white;
+    font-size: clamp(40px, 6vw, 68px);
+}
+
+.mapping-detail-hero p {
+    max-width: 650px;
+    color: #e8dfd3;
+    font-size: 18px;
+    line-height: 1.8;
+}
+
+.mapping-detail-description,
+.mapping-detail-map {
+    padding: 75px 10%;
+}
+
+.mapping-detail-description h2,
+.mapping-detail-map h2 {
+    color: var(--mapping-dark);
+    font-size: 34px;
+}
+
+.mapping-detail-text {
+    max-width: 850px;
+    color: #68665f;
+    font-size: 16px;
+    line-height: 1.9;
+}
+
+.mapping-detail-map {
+    background: var(--mapping-sand);
+}
+
+.mapping-detail-map #mapping-map {
+    min-height: 400px;
+    border: 0;
+}
+
+@media (max-width: 768px) {
+    .mapping-detail-hero,
+    .mapping-detail-description,
+    .mapping-detail-map {
+        padding: 60px 7%;
+    }
+}
