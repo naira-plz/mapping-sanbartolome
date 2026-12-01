@@ -107,9 +107,8 @@ $casa = get_page_by_path('casa-mayor-guerra');
             Próximamente podrás localizar los principales puntos
             de interés turístico en nuestro mapa interactivo.
         </p>
-        <div id="mapping-map">
-            Mapa interactivo en preparación
-        </div>
+        <div id="mapping-map" aria-label="Mapa interactivo de San Bartolomé">
+</div>
     </section>
 
 </main>
