@@ -13,3 +13,6 @@ Thumbs.db
 
 # WordPress y archivos temporales
 wp-config.php
+# Archivos temporales generados por WordPress
+www/html/wp-content/cache/
+www/html/wp-content/upgrade/

@@ -12,7 +12,7 @@ services:
       WORDPRESS_DB_PASSWORD: ${MYSQL_PASSWORD}
       WORDPRESS_DB_NAME: ${MYSQL_DATABASE}
     volumes:
-      - wordpress_data:/var/www/html
+      - ./www/html:/var/www/html
     depends_on:
       - db
     networks:
@@ -33,9 +33,9 @@ services:
       - mapping_network
 
 volumes:
-  wordpress_data:
   db_data:
 
 networks:
   mapping_network:
     driver: bridge
+
