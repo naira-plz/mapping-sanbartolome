@@ -55,14 +55,17 @@ Espacio dedicado a la cultura agrícola de Lanzarote y al homenaje de las person
 
 Edificio histórico de San Bartolomé representativo del patrimonio arquitectónico tradicional de Lanzarote.
 
+
 ## 5. Estructura de directorios
 
-```text
 mapping-sanbartolome/
 │
-├── archivos_auxiliares/
-├── backups/
 ├── capturas/
+│   ├── docker/
+│   ├── home/
+│   ├── poi/
+│   └── wordpress/
+│
 ├── www/
 │   └── html/
 │       └── wp-content/
@@ -78,9 +81,8 @@ mapping-sanbartolome/
 │
 ├── .gitignore
 ├── compose.yaml
-├── README.md
-└── .env
-```
+└── README.md
+
 
 ## 6. Instalación y ejecución
 
@@ -95,7 +97,7 @@ mapping-sanbartolome/
 1. Clonar el repositorio:
 
 ```bash
-git clone URL_DEL_REPOSITORIO
+git clone https://github.com/naira-plz/mapping-sanbartolome.git
 cd mapping-sanbartolome
 ```
 
