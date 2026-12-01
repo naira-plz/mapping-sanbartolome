@@ -1,18 +1,32 @@
-# Variables privadas
+# Credenciales y variables privadas
 .env
 .env.*
+backup.env
+wp-config.php
 
 # Copias de seguridad
 backups/*
 !backups/.gitkeep
+
+# Archivos auxiliares ajenos al proyecto
+archivos_auxiliares/
 
 # Archivos temporales
 .DS_Store
 Thumbs.db
 *.log
 
-# WordPress y archivos temporales
-wp-config.php
-# Archivos temporales generados por WordPress
-www/html/wp-content/cache/
-www/html/wp-content/upgrade/
+# No versionar el núcleo de WordPress
+www/html/*
+
+# Mantener el contenido de WordPress como estructura local
+!www/html/wp-content/
+
+# No versionar plugins, temas externos ni archivos adicionales
+www/html/wp-content/*
+
+# Versionar únicamente nuestro tema personalizado
+!www/html/wp-content/themes/
+www/html/wp-content/themes/*
+!www/html/wp-content/themes/mapping-san-bartolome/
+!www/html/wp-content/themes/mapping-san-bartolome/**
